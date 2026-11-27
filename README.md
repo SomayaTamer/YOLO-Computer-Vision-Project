@@ -69,7 +69,23 @@ The main objectives of this project are:
 8. Gain practical experience with the computer vision development workflow.
 
 ---
+## 🎥 Video Demonstrations
 
+All input and output videos are available in the project's [GitHub Releases](https://github.com/SomayaTamer/YOLO-Computer-Vision-Project/releases/tag/v1.0.0).
+
+### 🚗 Task 2: Object Counting
+
+| Video | Link |
+|---|---|
+| Input Video | [Watch / Download](https://github.com/SomayaTamer/YOLO-Computer-Vision-Project/releases/download/v1.0.0/car.detection.mp4) |
+| Output Video | [Watch / Download](https://github.com/SomayaTamer/YOLO-Computer-Vision-Project/releases/download/v1.0.0/object_counting_output.mp4) |
+
+### 👁️ Task 3: VisionEye Object Mapping
+
+| Video | Link |
+|---|---|
+| Input Video | [Watch / Download](https://github.com/SomayaTamer/YOLO-Computer-Vision-Project/releases/download/v1.0.0/task.3.mp4) |
+| Output Video | [Watch / Download](https://github.com/SomayaTamer/YOLO-Computer-Vision-Project/releases/download/v1.0.0/visioneye_output.mp4) |
 # 🛠️ Tasks and Implementations
 
 ## 🔥 Task 1: Fire and Smoke Detection
